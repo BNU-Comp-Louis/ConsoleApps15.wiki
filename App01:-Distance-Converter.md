@@ -33,18 +33,8 @@ The Application should:
 
 *This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/Test%201.jpg)
 ![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/Test2.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test3.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test4.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test5.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test6.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test7.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test8.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test9.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test10.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test11.jpg)
-![Screen Shot](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/test12.jpg)
+
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
