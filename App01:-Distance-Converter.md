@@ -59,13 +59,13 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | Feet = 1 Feet | Error Message | Error Message  | Ok |
+| 02 | Invalid unit | choice = 11 | Error Message | Error Message | Ok |
+| 03 | Invalid number | choice = "miles" | Error Message | Error Message | Ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. After every Conversion has been completed the app will ask the user if they wish to close the application every time. To Improve this a Menu item to quit the application would be more efficient.
+2. Limited amount of conversions that the user can select. 
+3. The user Can select the same conversion type and the app will not throw an error message that the conversion measurement is the same.
+4. Some of the answers provided are 16 digits long would be better to simply display up to 5 digits after the decimal point to improve the look of results.
+5. The Application Will does not allow negative numbers however the error message does not make sense as it says only digits allowed.
