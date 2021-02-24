@@ -38,8 +38,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups    
-
-*Please replace these examples*    
+ 
 ![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02Startup.jpg)
 ![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Input.jpg) 
 ![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20output.jpg) 
