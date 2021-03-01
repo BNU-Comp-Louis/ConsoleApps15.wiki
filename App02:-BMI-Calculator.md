@@ -58,8 +58,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Implement a check to ensure that the user Inputs are realistic as currently, the user can enter any values for weight and height.
+2. Improve the Layout of the CSS on the Website version 
+3. Include more information when the user gets there results relating to there result and exercise or diet to improve there BMI.
+4. Display NHS information and guidance when a result is completed on the Website.
+5. On the console Application add more information for the user to see regarding BMI and their results.
