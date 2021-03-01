@@ -30,7 +30,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
-![UML Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/Class_Diagram2.jpg)
+![UML Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/Class_Diagram2.jpg)
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -39,21 +39,23 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
  
-![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02Startup.jpg)
-![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Input.jpg) 
-![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20output.jpg) 
-![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Bame.jpg)     
+![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02Startup.jpg)
+![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20Input.jpg) 
+![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20output.jpg) 
+![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20Bame.jpg)     
 ### Web Screen Shots (12 Marks)
 
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Web1.jpg" width="400" />    
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Web2.jpg" width=400" />    
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App01/Testing/App02%20Web3.jpg" width=400" />     
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20Web1.jpg" width="400" />    
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20Web2.jpg" width=400" />    
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20Web3.jpg" width=400" />     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-### Black Box **OR** Unit Tests (48 Marks)
+### Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+![BMI Calculator](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App02/Testing/App02%20UnitTests.jpg)
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
