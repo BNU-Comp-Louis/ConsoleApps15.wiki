@@ -26,7 +26,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Example Screen Shots (36 Marks)
 
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingMarkErrorMsg" width="330" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingMarkErrorMsg.jpg" height="330" />  
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg" width="330" />  
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingOutputStats.jpg" width="330" />  
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/testingOutputMarks.jpg" width="330" />  
