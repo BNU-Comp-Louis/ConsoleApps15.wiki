@@ -26,12 +26,12 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Example Screen Shots (36 Marks)
 
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingMarkErrorMsg.jpg" height="330" />  
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg" width="330" />  
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingOutputStats.jpg" width="330" />  
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/testingOutputMarks.jpg" width="330" />  
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingInputMarks.jpg" width="330" />  
-<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingDisplayMenu.jpg" width="330" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingMarkErrorMsg.jpg" height="410" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg" height="410" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingOutputStats.jpg" height="410" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/testingOutputMarks.jpg" height="410" />  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingInputMarks.jpg" height="410"/>  
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingDisplayMenu.jpg" height="410" />  
 
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
