@@ -22,12 +22,25 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram (12 Marks)
 ![App03 Use Case Diamgram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/UseCase.jpg)
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![App03 Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/Class%20Diagram.jpg)
 ## Testing
-### Example Screen Shots (36 Marks)
+### Example Screen Shots (36 Marks)<table>
+  <tr>
+    <td> <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingDisplayMenu.jpg"  alt="1" width = 360px height = 640px ></td>
+
+    <td><img src="img2.png" alt="2" width = 360px height = 640px></td>
+   </tr> 
+   <tr>
+      <td><img src="./Scshot/cab_arrived.png" alt="3" width = 360px height = 640px></td>
+
+      <td><img src="./Scshot/trip_end.png" align="right" alt="4" width = 360px height = 640px>
+  </td>
+  </tr>
+</table>
+
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+![Unit Testing](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/Unit%20Testing.jpg)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
