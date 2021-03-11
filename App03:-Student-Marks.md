@@ -26,11 +26,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Example Screen Shots (36 Marks)
 ![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingDisplayMenu.jpg =309x335)
-![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingInputMarks.jpg =309x335)
-![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/testingOutputMarks.jpg =309x335)
-![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingOutputStats.jpg =309x335)
-![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg =309x335)
-![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg =309x335)
+![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingInputMarks.jpg=309x335)
+![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/testingOutputMarks.jpg=309x335)
+![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingOutputStats.jpg=309x335)
+![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg=309x335)
+![Console App Screenshots](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/TestingGradeProfile.jpg=309x335)
 
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
