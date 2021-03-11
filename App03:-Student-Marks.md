@@ -45,8 +45,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Unit Testing](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App03/Screenshots/Unit%20Testing.jpg)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Currently the Webapp only displays the overall data of all students that have been entered. It would be better to have more displays with graphs and display each student within that graph as well so individual and overall data was visible.
+2. Currently the App only accepted One mark, A Improvement would be to include more marks and modules to log more data for the students. This is includes a first and last name.
+3. Increase the amount of data that the student has when they are created such as course and start date, this would be a good extension for the web version.
+4. Extra menu items in the console app would be better functions such as remove mark or add/remove student would be an improvement. 
+5. Following on from the web improvements, for inputting data it would be better to have drop downs for course module and mark, this will reduce typing errors and make it easy to input data for the students, therefore, improving the functionality of the app.
