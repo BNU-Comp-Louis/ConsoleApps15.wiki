@@ -29,7 +29,9 @@ The user can:-
 ![Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/Screenshots/UML.jpg)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-Displaying News Feed:
+
+*Displaying News Feed:*
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
