@@ -27,25 +27,25 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/Screenshots/UML.jpg)
-##Testing (18 marks)
+## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 
-###Displaying News Feed:
+### Displaying News Feed:
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/newsfeed.jpg"/>
 
-###Displaying Posts by User order:
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/name%20sort.jpg/>
+### Displaying Posts by User order:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/name%20sort.jpg"/>
 
-###Displaying Posts by Date/Time order:
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/timesort.jpg/>
+### Displaying Posts by Date/Time order:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/timesort.jpg"/>
 
-###Displaying Posts by Search Function:
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/namesearch.jpg/>
+### Displaying Posts by Search Function:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/namesearch.jpg"/>
 
-###Liking and Commenting on a Post:
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commentstest.jpg/>
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttested.jpg/>
-<https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttest2.jpg/>
+### Liking and Commenting on a Post:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commentstest.jpg"/>
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttested.jpg"/>
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttest2.jpg"/>
 
 
 ### Black Box Testing
