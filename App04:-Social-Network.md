@@ -42,18 +42,29 @@ The user can:-
 ### Displaying Posts by Search Function:
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/namesearch.jpg"/>
 
+### Displaying Posts by ID Order:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/idsort.jpg"/>
+
 ### Liking and Commenting on a Post:
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commentstest.jpg"/>
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttested.jpg"/>
 <img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/commenttest2.jpg"/>
+
+### Creating a Post:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/phototestcreate.jpg"/>
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/createdtestuser.jpg"/>
+
+### Deleting a Post:
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/deleting%20test.jpg"/>
+<img src="https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/deleted%20user.jpg"/>
 
 
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Implementing a login system for a user to be able to view their own posts and likes etc. This would allow the user to easily see what posts they have uploaded and also what they have liked or commented on.  
+2. Add an upload button that would search the Users own local files then upload them to the database to allow the user to easily add photos to posts within the website, as the current version is not user friendly. 
+3. Improving the filters of the news feed to allow to search for certain types of post "Image or text" and be able to add other Users to see their posts in your feed, to personalise the site to your own preferences. 
+4. Remove the like button from the Add post as the current you have to mark this as "0" to add the post, this doesn't make a great deal of sense for the user to have to do to upload a post.
+5. Be able to like the posts from the news feed instead of having to go into the details of each post. This would be much more user friendly and faster to use, possibly even a drop-down for each post to also add a comment as well from the same page, other than being redirected to do each function. 
