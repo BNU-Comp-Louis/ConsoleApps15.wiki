@@ -26,9 +26,10 @@ The user can:-
 ![Use Case Disgram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/UseCase.jpg)
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/BNU-Comp-Louis/ConsoleApps15/blob/master/ConsoleAppProject/App04/Screenshots/UML.jpg)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+Displaying News Feed:
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
