@@ -10,4 +10,4 @@ A paragraph of your interests in computing and why you enrolled in your course
 4. [App04: Social Network](https://github.com/BNU-Comp-Louis/ConsoleApps15/wiki/App04:-Social-Network)
 
 ## Course Work Assessment Part B
-5. [App05: RPS Game]()
+5. [App05: RPS Game](https://github.com/LpSymons/R-P-S-Game/wiki/RPS-Game)
